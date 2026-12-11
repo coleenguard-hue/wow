@@ -1,0 +1,147 @@
+﻿/* COLORS */
+:root {
+    --cream: #FFF5E8;
+    --orange: #D66B2B;
+    --dark-orange: #A94719;
+    --brown: #57351F;
+    --light-orange: #FCE2C8;
+}
+
+/* GENERAL */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: var(--cream);
+    color: var(--brown);
+}
+
+/* NAVIGATION BAR */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 8%;
+    background-color: var(--cream);
+    box-shadow: 0 2px 10px rgba(0,0,0,0.08);
+}
+
+.logo {
+    color: var(--dark-orange);
+    font-size: 26px;
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+    gap: 30px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: var(--brown);
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.nav-links a:hover {
+    color: var(--orange);
+}
+
+/* HOME SECTION */
+.hero {
+    min-height: 450px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 60px 20px;
+
+    background:
+    linear-gradient(rgba(45,25,10,0.5),
+    rgba(45,25,10,0.5)),
+    center/cover;
+
+    color: white;
+}
+
+.hero-content h4 {
+    color: #FFD1A6;
+    letter-spacing: 3px;
+    margin-bottom: 20px;
+}
+
+.hero-content h1 {
+    font-size: 45px;
+    margin-bottom: 20px;
+}
+
+.hero-content p {
+    font-size: 16px;
+    margin-bottom: 30px;
+    line-height: 1.6;
+}
+
+.hero-btn {
+    display: inline-block;
+    background-color: var(--orange);
+    color: white;
+    padding: 13px 28px;
+    border-radius: 25px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.hero-btn:hover {
+    background-color: var(--dark-orange);
+}
+
+/* WELCOME SECTION */
+.welcome {
+    text-align: center;
+    padding: 70px 15%;
+}
+
+.welcome h2 {
+    color: var(--dark-orange);
+    font-size: 30px;
+    margin-bottom: 18px;
+}
+
+.welcome p {
+    color: var(--brown);
+    line-height: 1.8;
+}
+
+/* FOOTER */
+footer {
+    background-color: var(--brown);
+    color: var(--cream);
+    text-align: center;
+    padding: 22px;
+}
+
+/* MOBILE RESPONSIVE */
+@media (max-width: 600px) {
+
+    .navbar {
+        flex-direction: column;
+        gap: 18px;
+    }
+
+    .nav-links {
+        gap: 20px;
+    }
+
+    .hero-content h1 {
+        font-size: 32px;
+    }
+
+    .welcome {
+        padding: 50px 8%;
+    }
+}
